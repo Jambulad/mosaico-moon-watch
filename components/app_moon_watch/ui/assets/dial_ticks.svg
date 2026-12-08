@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <circle cx="180" cy="180" r="158" fill="none" stroke="#71819A" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="180" cy="180" r="145" fill="none" stroke="#71819A" stroke-opacity=".10" stroke-width="1"/>
+  <circle cx="180" cy="180" r="157" fill="none" stroke="#C9D3E2" stroke-opacity=".55" stroke-width="2" stroke-dasharray="2 14.45"/>
+  <g stroke="#E8A96E" stroke-width="3" stroke-linecap="round" opacity=".8">
+    <path d="M180 14v12"/>
+    <path d="M180 14v12" transform="rotate(30 180 180)"/>
+    <path d="M180 14v12" transform="rotate(60 180 180)"/>
+    <path d="M180 14v12" transform="rotate(90 180 180)"/>
+    <path d="M180 14v12" transform="rotate(120 180 180)"/>
+    <path d="M180 14v12" transform="rotate(150 180 180)"/>
+    <path d="M180 14v12" transform="rotate(180 180 180)"/>
+    <path d="M180 14v12" transform="rotate(210 180 180)"/>
+    <path d="M180 14v12" transform="rotate(240 180 180)"/>
+    <path d="M180 14v12" transform="rotate(270 180 180)"/>
+    <path d="M180 14v12" transform="rotate(300 180 180)"/>
+    <path d="M180 14v12" transform="rotate(330 180 180)"/>
+  </g>
+</svg>

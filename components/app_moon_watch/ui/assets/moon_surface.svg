@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="disc"><circle cx="120" cy="120" r="110"/></clipPath>
+  </defs>
+  <g clip-path="url(#disc)">
+    <circle cx="120" cy="120" r="110" fill="#C9C7BF"/>
+    <ellipse cx="153" cy="75" rx="76" ry="69" fill="#F0EDE2" opacity=".28"/>
+    <ellipse cx="77" cy="174" rx="78" ry="68" fill="#555E68" opacity=".22"/>
+    <g fill="#74787A" opacity=".28" stroke="#F2F0E7" stroke-opacity=".3" stroke-width="2">
+      <circle cx="71" cy="71" r="16"/>
+      <circle cx="152" cy="57" r="11"/>
+      <circle cx="183" cy="104" r="19"/>
+      <circle cx="111" cy="144" r="13"/>
+      <circle cx="62" cy="165" r="21"/>
+      <circle cx="150" cy="184" r="10"/>
+      <circle cx="97" cy="105" r="7"/>
+      <circle cx="197" cy="153" r="8"/>
+      <circle cx="132" cy="91" r="5"/>
+      <circle cx="83" cy="197" r="8"/>
+      <circle cx="166" cy="132" r="6"/>
+      <circle cx="48" cy="119" r="9"/>
+    </g>
+    <g fill="none" stroke="#F3F0E5" stroke-opacity=".22" stroke-width="2">
+      <circle cx="71" cy="71" r="13"/>
+      <circle cx="152" cy="57" r="8"/>
+      <circle cx="183" cy="104" r="16"/>
+      <circle cx="111" cy="144" r="10"/>
+      <circle cx="62" cy="165" r="18"/>
+      <circle cx="150" cy="184" r="7"/>
+      <circle cx="97" cy="105" r="4"/>
+      <circle cx="197" cy="153" r="5"/>
+      <circle cx="132" cy="91" r="3"/>
+      <circle cx="83" cy="197" r="5"/>
+      <circle cx="166" cy="132" r="3"/>
+      <circle cx="48" cy="119" r="6"/>
+    </g>
+  </g>
+  <circle cx="120" cy="120" r="110" fill="none" stroke="#F2EEE4" stroke-opacity=".42" stroke-width="2"/>
+</svg>
